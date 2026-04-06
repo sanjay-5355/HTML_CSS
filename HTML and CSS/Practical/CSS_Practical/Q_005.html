@@ -1,0 +1,94 @@
+<!-- Build a responsive webpage that includes:
+o A navigation bar.
+o A content section with two columns.
+o A footer.
+Additional Requirements:
+o Use media queries to make the webpage responsive for mobile devices.
+o On smaller screens (below 768px), stack the columns vertically.
+o Adjust the font sizes and padding to improve readability on mobile -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      main {
+        box-sizing: border-box;
+      }
+      .navbar {
+        width: 100%;
+        border: 2px solid black;
+        background-color: khaki;
+        text-align: center;
+        padding: 15px;
+      }
+      .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+      }
+      .left {
+        border: 2px solid black;
+        background-color: lightblue;
+        padding: 20px;
+      }
+      .right {
+        border: 2px solid black;
+        background-color: lightgreen;
+        padding: 20px;
+      }
+      .footer {
+        background-color: black;
+        color: white;
+        padding: 10px;
+        text-align: center;
+      }
+      @media (max-width: 768px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+
+        .navbar {
+          font-size: 16px;
+          background-color: brown;
+          padding: 10px;
+        }
+
+        .left,
+        .right {
+          font-size: 16px;
+          padding: 10px;
+        }
+        .footer {
+          background-color: teal;
+          color: black;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="navbar">
+        <h2>This is navbar</h2>
+      </div>
+
+      <div class="container">
+        <div class="left">
+          <h3>Left Column</h3>
+          <p>Left side content</p>
+        </div>
+        <div class="right">
+          <h3>Right Column</h3>
+          <p>Right side content</p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <h2>Footer Section</h2>
+      </div>
+    </div>
+  </body>
+</html>

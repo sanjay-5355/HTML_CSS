@@ -1,0 +1,39 @@
+<!-- Task: Create a contact form with the following fields:
+o Full name (text input)
+o Email (email input)
+o Phone number (tel input)
+o Subject (dropdown menu)
+o Message (textarea)
+o Submit button -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id ="name" name="name" placeholder="Enter your Full name" />
+      <br /><br />
+      <label for="email">Email</label>
+      <input type="email" id ="email" name="email" placeholder="Enter your email " />
+      <br /><br />
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your Contact Number" />
+      <br /><br />
+      <label for="subject">Subject</label>
+      <select id="subject" name="subject">
+        <option>JAVA</option>
+        <option>PYTHON</option>
+      </select>
+      <br /><br />
+      <label for="message">For Query</label>
+      <textarea type="text" id="message" name="message" placeholder="Enter your message here!"></textarea>
+      <br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

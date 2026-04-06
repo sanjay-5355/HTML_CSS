@@ -1,0 +1,99 @@
+<!-- Create a blog post layout with the following:
+o A title, subtitle, and body content.
+o Use at least two different fonts (one for headings, one for body content).
+o Style the text to be responsive and easy to read.
+Additional Requirements:
+o Use a custom font from Google Fonts.
+o Adjust line-height, font-size, and spacing for improved readability. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Merriweather&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        margin: 0;
+        background-color: #f5f5f5;
+
+        font-family: "Merriweather", serif;
+      }
+
+      .blog {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 20px;
+        background-color: white;
+      }
+
+      .title {
+        font-family: "Poppins", sans-serif;
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        font-family: "Poppins", sans-serif;
+        font-size: 18px;
+        color: grey;
+        margin-bottom: 15px;
+      }
+
+      .content {
+        font-size: 18px;
+        line-height: 1.7;
+        letter-spacing: 0.5px;
+      }
+
+      @media (max-width: 768px) {
+        .blog {
+          margin: 20px;
+          padding: 15px;
+        }
+
+        .title {
+          font-size: 24px;
+        }
+
+        .subtitle {
+          font-size: 16px;
+        }
+
+        .content {
+          font-size: 14px;
+          line-height: 1.6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="blog">
+      <div class="title">
+        <h1>The Future of Web Development</h1>
+      </div>
+      <div class="subtitle">
+        <h3>How modern tools are shaping the web-</h3>
+      </div>
+      <div class="content">
+        <p>
+          Web development has evolved rapidly over the past decade. From simple
+          static pages to dynamic, interactive applications, the modern web is
+          more powerful than ever.
+        </p>
+
+        <p>
+          Technologies like JavaScript frameworks, CSS Grid, and Flexbox have
+          made it easier to create responsive and visually appealing layouts.
+        </p>
+
+        <p>
+          As we move forward, developers must focus on performance,
+          accessibility, and user experience to build better applications.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

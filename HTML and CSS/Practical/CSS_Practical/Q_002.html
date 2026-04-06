@@ -1,0 +1,71 @@
+<!-- Task: Create a profile card layout using the box model. The profile card should
+include:
+o A profile picture.
+o The user’s name and bio.
+o A button to "Follow" the user.
+Additional Requirements:
+o Add padding and borders to the elements.
+o Ensure the layout is clean and centered on the page using CSS margins.
+o Use the box-sizing property to demonstrate both content-box and border-box
+ondifferent elements. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: beige;
+      }
+      .card {
+        width: 320px;
+        padding: 2px;
+        margin: 50px 600px;
+        border: 10px solid black;
+        text-align: center;
+        background-color: wheat;
+        box-sizing: border-box;
+        box-shadow: 4px 4px 20px black;
+      }
+      .card img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 3px solid black;
+        box-sizing: content-box;
+      }
+      .bio {
+        border: 2px solid black;
+        padding: 10px;
+        margin: 10px;
+      }
+      .btn {
+        border: 1px solid black;
+        padding: 10px;
+        background-color: yellowgreen;
+        color: white;
+      }
+      .btn:hover {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="profile.png" alt="Profile Image" />
+
+      <h2>RAHUL</h2>
+
+      <p class="bio">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas excepturi
+        aliquid itaque porro, veniam quibusdam, dolore saepe rem tempora
+        reiciendis impedit tenetur id iusto quidem repellendus inventore cum.
+        Ullam, veritatis.
+      </p>
+
+      <button class="btn">FOllOW</button>
+    </div>
+  </body>
+</html>
